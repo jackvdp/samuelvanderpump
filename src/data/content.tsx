@@ -73,8 +73,15 @@ export const contentSections = [
     ]
   },
   {
-    id: "contact",
+    id: "news",
     number: "06",
+    title: "News",
+    description: "The latest press coverage, updated throughout the day.",
+    newsFeed: true
+  },
+  {
+    id: "contact",
+    number: "07",
     title: "Contact",
     email: "info@bnocagency.com",
     description: "For business enquiries, media requests, or charitable partnership opportunities, please get in touch.",
