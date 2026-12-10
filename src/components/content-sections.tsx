@@ -4,6 +4,7 @@ import SectionCard from "./section-card";
 import { contentSections } from "@/data/content";
 import Image from "next/image";
 import { useOpeningDelay } from "@/hooks/use-opening-delay";
+import NewsFeed from "./news-feed";
 import {SiInstagram, SiLinkedin, SiTiktok, SiFacebook, SiYoutube, SiApple, SiSpotify, SiAudible} from "react-icons/si";
 
 const socialIconMap = {
@@ -296,6 +297,9 @@ export default function ContentSections() {
                   ))}
                 </div>
               )}
+
+              {/* Live headlines (News section) */}
+              {section.newsFeed && <NewsFeed />}
 
               {/* Email (if exists - Contact section) */}
               {section.email && (
