@@ -180,7 +180,18 @@ export default function ContentSections() {
                             fontSize: "16px",
                           }}
                         >
-                          {show.name}
+                          {show.link ? (
+                            <a
+                              href={show.link}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="hover:opacity-70 transition-opacity"
+                            >
+                              {show.name}
+                            </a>
+                          ) : (
+                            show.name
+                          )}
                         </h4>
                         {show.network && (
                           <span
