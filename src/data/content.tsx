@@ -44,6 +44,12 @@ export const contentSections = [
         description: "Featured cast member on the award-winning reality series chronicling the lives of affluent young people in West London."
       },
       {
+        name: "Made in Chelsea: Sam Vanderpump's Story",
+        network: "E4",
+        link: "https://www.channel4.com/programmes/made-in-chelsea-sam-vanderpumps-story",
+        description: "Two-part documentary following Samuel and his wife Alice from his diagnosis with end-stage liver disease through the wait for a life-saving transplant, the birth of their son, and his campaign to raise awareness of organ donation."
+      },
+      {
         name: "Vanderpump Villa",
         network: "Hulu",
         logo: "/logos/vanderpumpvilla.webp",
