@@ -34,7 +34,8 @@ export default function FilmSection({ id, number, title, film, children }: Props
       {meta && (
         <>
           <LazyFilm src={meta.src} poster={meta.poster} className="absolute inset-0 h-full w-full object-cover" />
-          {/* keep the copy legible over the film */}
+          {/* keep the copy legible over the film (copy spans the full width on phones) */}
+          <div className="absolute inset-0 bg-black/45 md:hidden" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/55 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black to-transparent" />
           <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black to-transparent" />

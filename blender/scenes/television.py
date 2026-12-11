@@ -41,7 +41,12 @@ def screen_material(i, path):
         mapping = nt.nodes.new("ShaderNodeMapping")
         coord = nt.nodes.new("ShaderNodeTexCoord")
         aspect = (w / h) / (W / H)
-        sx, sy = (1 / aspect, 1) if aspect > 1 else (1, aspect)
+        if "/logos/" in path:
+            # logos fit inside the screen (letterboxed on black) so nothing is cut off
+            sx, sy = (1, aspect) if aspect > 1 else (1 / aspect, 1)
+        else:
+            # photos fill the screen, cropped around the centre
+            sx, sy = (1 / aspect, 1) if aspect > 1 else (1, aspect)
         mapping.inputs["Scale"].default_value = (sx, sy, 1)
         mapping.inputs["Location"].default_value = ((1 - sx) / 2, (1 - sy) / 2, 0)
         nt.links.new(coord.outputs["UV"], mapping.inputs["Vector"])
