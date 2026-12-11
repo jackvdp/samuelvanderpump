@@ -9,6 +9,7 @@ export const aboutContent = {
 export const contentSections = [
   {
     id: "vanderpump-fx",
+    film: "fx",
     number: "02",
     title: "Vanderpump FX",
     logo: "/logos/vanderpumpfx.png",
@@ -19,6 +20,7 @@ export const contentSections = [
   },
   {
     id: "vanderpod",
+    film: "podcast",
     number: "03",
     title: "Vanderpod",
     logo: "/logos/vanderpod.jpg",
@@ -33,6 +35,7 @@ export const contentSections = [
   },
   {
     id: "television",
+    film: "television",
     number: "04",
     title: "Television",
     shows: [
@@ -60,6 +63,7 @@ export const contentSections = [
   },
   {
     id: "charity",
+    film: "charity",
     number: "05",
     title: "Charitable Work",
     ambassadorships: [
