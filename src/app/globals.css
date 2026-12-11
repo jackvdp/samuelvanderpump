@@ -29,6 +29,11 @@
   --nero: #1e1d1d;
 }
 
+@utility font-serif-display {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-weight: 400;
+}
+
 @utility font-pixel {
   font-family: var(--font-pixel), ui-monospace, monospace;
 }
@@ -41,6 +46,11 @@
   html {
     /* Prevent scroll bounce */
     overscroll-behavior: none;
+  }
+
+  ::selection {
+    background: var(--flame);
+    color: #fff;
   }
   
   body {
